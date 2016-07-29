@@ -1,13 +1,8 @@
-1. UI
-    a. Scroll through half-screen-length, centered, floating pictures to choose the right one.
-    b. After selecting picture, choose brightly-colored bird.
-2. Geolocation chooses different pictures to display. ("this picture has moved")
-3. Users can upload, rate, comment on audio.
-
-* 1\. item 
-    * 1.1\. item
-    * 1.2\. item
-* 2\. item 
+* 1\. UI
+    * 1.1\. Scroll through half-screen-length, centered, floating pictures to choose the right one.
+    * 1.2\. After selecting picture, choose brightly-colored bird.
+* 2\. Geolocation chooses different pictures to display. ("this picture has moved")
+* 3\. Users can upload, rate, comment on audio.
 
 MVP: simply click on gallery number and then picture. Play the audio.
 
