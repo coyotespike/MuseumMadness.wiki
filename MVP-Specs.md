@@ -4,6 +4,11 @@
 2. Geolocation chooses different pictures to display. ("this picture has moved")
 3. Users can upload, rate, comment on audio.
 
+* 1\. item 
+    * 1.1\. item
+    * 1.2\. item
+* 2\. item 
+
 MVP: simply click on gallery number and then picture. Play the audio.
 
 so, if we’re gonna make an MVP, we are going to have 5 paintings from the National Gallery to work around: 
