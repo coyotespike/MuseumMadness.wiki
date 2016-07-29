@@ -1,6 +1,6 @@
 1. UI
-  a. scroll past half-screen-length, centered, floating pictures to choose the right one.
-  b. After selecting picture, choose brightly-colored bird.
+--- scroll past half-screen-length, centered, floating pictures to choose the right one.
+--- After selecting picture, choose brightly-colored bird.
 2. Geolocation chooses different pictures to display. ("this picture has moved")
 3. Users can upload, rate, comment on audio.
 
