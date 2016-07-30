@@ -14,6 +14,10 @@ Further, by using AppHub or another service, you can hot update your app, withou
 - https://facebook.github.io/react-native/docs/getting-started.html#content
 - https://www.smashingmagazine.com/2016/04/the-beauty-of-react-native-building-your-first-ios-app-with-javascript-part-1/
 - https://www.smashingmagazine.com/2016/04/how-to-build-your-first-ios-app-with-javascript/
+- [NavExp Notes](https://gist.github.com/brentvatne/52af349a6b6ef2ee1b06)
+- [ReactNative Hub](http://www.reactnative.com/)
+- [Rangle's ReactNative workshop](https://rangle-io.gitbooks.io/react-native-workshop/content/)
+- [Redux, which is much like re-frame and is important to RN](http://redux.js.org/)
 - http://cljsrn.org
 - https://github.com/leecade/react-native-swiper
 - https://github.com/drapanjanas/re-natal
