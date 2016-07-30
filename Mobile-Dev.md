@@ -22,3 +22,5 @@ Further, by using AppHub or another service, you can hot update your app, withou
 - https://github.com/leecade/react-native-swiper
 - https://github.com/drapanjanas/re-natal
 - https://github.com/vikeri/re-navigate
+
+- [Routing and Navigation in React Native](http://blog.paracode.com/2016/01/05/routing-and-navigation-in-react-native/)
