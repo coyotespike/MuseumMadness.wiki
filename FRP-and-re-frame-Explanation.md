@@ -42,6 +42,9 @@ person who hasn't written down their memories - no one else knows those
 memories. When the history is in the app-db, we can make other components do
 different things based on that history.
 
+And so the app-db holds our history, adding to its cardstack when we change rooms.
+The Navigator component just changes when the app-db changes. It watches the app-db.
+
 That's the Functional part of our Functional Reactive Programming. What's the
 Reactive part?
 
