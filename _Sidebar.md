@@ -5,6 +5,7 @@
 - [LH Project Wiki] (https://github.com/coyotespike/LH/wiki)
 
 [[Mobile Dev]]
+[[FRP and re-frame Explanation]]
 
 [[MVP Specs]]
 
