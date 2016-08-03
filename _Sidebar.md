@@ -10,6 +10,8 @@
 
 [[MVP Specs]]
 
+[[Installing a New Component: Swiper Example]]
+
 [[Recording Notes]]
 
 [[Relevant Products and Companies]]
