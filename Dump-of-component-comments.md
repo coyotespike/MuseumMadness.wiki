@@ -16,14 +16,14 @@ Then, shut down the terminal which runs your packager, and your Simulator. Re-st
 Next, get the Swiper into this particular app by putting this up at the top with the other component defs:  
 `(def Swiper (js/require "react-native-swiper"))`
 
-(To be clear, we follow similar steps in JavaScript. You install it with `npm` like above, and then `require` it like we just did.)
+(To be clear, we follow similar steps in JavaScript. You install it with `npm` like above, and then `require` it like we just did with `js/require`.)
 
 Get it ready for use by adapting the Swiper into a Reagent class: 
 `(def swiper (r/adapt-react-class Swiper))`
 
 You are now able to use your swiper in a view.
 ```
-(defn swiper-view []
+(defn swiper-scene []
   [swiper {:style {} :shows-buttons true}
    [view {:style {:flex 1 :justify-content "center" :align-items "center" :background-color "skyblue"}}
     [text {:style {:font-size 30 :font-weight "200" :color "black"}} "hello"]]
