@@ -1,3 +1,4 @@
+### Installing a new component
 Here is how to install a new component, and use it. If you start
 a new project, you will need to use npm to install it again (it
 isn't installed everywhere on your development machine, just in
@@ -12,11 +13,16 @@ Then run `re-natal use-figwheel`.
 
 Then, shut down the terminal which runs your packager, and your Simulator. Re-start it with `react-native run-ios`.
 
-Next, get the Swiper into ClojureScript by putting this up at the top with the other component defs:  
+Next, get the Swiper into this particular app by putting this up at the top with the other component defs:  
+`(def Swiper (js/require "react-native-swiper"))`
+
+(To be clear, we follow similar steps in JavaScript. You install it with `npm` like above, and then `require` it like we just did.)
+
+Get it ready for use by adapting the Swiper into a Reagent class: 
 `(def swiper (r/adapt-react-class Swiper))`
 
 
-
+### Miscellaneous notes which you can ignore for now.
 You can see how the navigation is updating our app-db by
 running "lein figwheel ios" to start a repl, then running (in-ns
 'myapp.db). Then, just type in "app-db" and hit enter. After you
