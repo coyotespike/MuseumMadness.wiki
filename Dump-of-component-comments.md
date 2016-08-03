@@ -21,6 +21,23 @@ Next, get the Swiper into this particular app by putting this up at the top with
 Get it ready for use by adapting the Swiper into a Reagent class: 
 `(def swiper (r/adapt-react-class Swiper))`
 
+You are now able to use your swiper in a view.
+```
+(defn swiper-view []
+  [swiper {:style {} :shows-buttons true}
+   [view {:style {:flex 1 :justify-content "center" :align-items "center" :background-color "skyblue"}}
+    [text {:style {:font-size 30 :font-weight "200" :color "black"}} "hello"]]
+   [view {:style {:flex 1 :justify-content "center" :align-items "center" :background-color "steelblue"}}
+    [text {:style {:font-size 30 :font-weight "200"}} "How are you?"]]
+   [view {:style {:flex 1 :justify-content "center" :align-items "center" :background-color "aquamarine"}}
+    [image {:source logo-img
+            :style  {:width 80 :height 80 :margin-bottom 30}}]    
+    [text {:style {:font-size 30 :font-weight "200"}} "Simple and beautiful"]]])
+```
+
+
+
+
 
 ### Miscellaneous notes which you can ignore for now.
 You can see how the navigation is updating our app-db by
