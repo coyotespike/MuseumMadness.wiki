@@ -3,11 +3,17 @@ a new project, you will need to use npm to install it again (it
 isn't installed everywhere on your development machine, just in
 that folder).
 
-npm i react-native-swiper --save 
+To get the component into your React Native project, run:  
+`npm i react-native-swiper --save`
 
-re-natal use-component react-native-swiper
+To tell re-natal about it, run:    
+`re-natal use-component react-native-swiper`  
+Then run `re-natal use-figwheel`.
 
-(def swiper (r/adapt-react-class Swiper))
+Then, shut down the terminal which runs your packager, and your Simulator. Re-start it with `react-native run-ios`.
+
+Next, get the Swiper into ClojureScript by putting this up at the top with the other component defs:  
+`(def swiper (r/adapt-react-class Swiper))`
 
 
 
