@@ -3,9 +3,9 @@ a new project, you will need to use npm to install it again (it
 isn't installed everywhere on your development machine, just in
 that folder).
 
-npm i react-native-swiper --save re-natal
-use-component react-native-swiper
-(def swiper (r/adapt-react-class Swiper))
+npm i react-native-swiper --save re-natal \\
+use-component react-native-swiper \\
+(def swiper (r/adapt-react-class Swiper)) \\
 
 
 You can see how the navigation is updating our app-db by
