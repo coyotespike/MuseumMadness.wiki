@@ -25,3 +25,4 @@ Further, by using AppHub or another service, you can hot update your app, withou
 - [A more substantive example of navigation](https://github.com/weltan/navigation/blob/master/src/navigator_cljs/ios/core.cljs)
 - [NavigationExperimental's original home, with helpful links](https://github.com/ericvicenti/navigation-rfc)
 - [Routing and Navigation in React Native](http://blog.paracode.com/2016/01/05/routing-and-navigation-in-react-native/)
+- [Externs for React Native, nice](https://github.com/artemyarulin/react-native-externs)
