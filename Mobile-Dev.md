@@ -26,4 +26,4 @@ Further, by using AppHub or another service, you can hot update your app, withou
 - [NavigationExperimental's original home, with helpful links](https://github.com/ericvicenti/navigation-rfc)
 - [Routing and Navigation in React Native](http://blog.paracode.com/2016/01/05/routing-and-navigation-in-react-native/)
 - [Externs for React Native, nice](https://github.com/artemyarulin/react-native-externs)
-- [Someone liked this as an easy mobile database(https://github.com/realm/realm-js)
+- [Someone liked this as an easy mobile database](https://github.com/realm/realm-js)
