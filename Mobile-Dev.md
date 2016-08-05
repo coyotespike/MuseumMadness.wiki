@@ -11,17 +11,16 @@ Further, by using AppHub or another service, you can hot update your app, withou
 - https://www.udemy.com/ios9-swift/?couponCode=iOSQ
 
 ### ClojureScript and React Native
-- https://facebook.github.io/react-native/docs/getting-started.html#content
-- https://www.smashingmagazine.com/2016/04/the-beauty-of-react-native-building-your-first-ios-app-with-javascript-part-1/
-- https://www.smashingmagazine.com/2016/04/how-to-build-your-first-ios-app-with-javascript/
+- [React-Native Docs from Facebook](https://facebook.github.io/react-native/docs/getting-started.html#content)
+- [A guide to building an iOS app with JavaScript](https://www.smashingmagazine.com/2016/04/the-beauty-of-react-native-building-your-first-ios-app-with-javascript-part-1/)
 - [NavExp Notes](https://gist.github.com/brentvatne/52af349a6b6ef2ee1b06)
 - [ReactNative Hub](http://www.reactnative.com/)
 - [Rangle's ReactNative workshop](https://rangle-io.gitbooks.io/react-native-workshop/content/)
 - [Redux, which is much like re-frame and is important to RN](http://redux.js.org/)
-- http://cljsrn.org
-- https://github.com/leecade/react-native-swiper
-- https://github.com/drapanjanas/re-natal
-- https://github.com/vikeri/re-navigate
+- [ClojureScript React Native home, resources](http://cljsrn.org)
+- [Swiper component home](https://github.com/leecade/react-native-swiper)
+- [Re-natal, your skeleton project for ClojureScript React Native](https://github.com/drapanjanas/re-natal)
+- [How to navigate in mobile ClojureScript, re-navigate](https://github.com/vikeri/re-navigate)
 - [A more substantive example of navigation](https://github.com/weltan/navigation/blob/master/src/navigator_cljs/ios/core.cljs)
 - [NavigationExperimental's original home, with helpful links](https://github.com/ericvicenti/navigation-rfc)
 - [Routing and Navigation in React Native](http://blog.paracode.com/2016/01/05/routing-and-navigation-in-react-native/)
