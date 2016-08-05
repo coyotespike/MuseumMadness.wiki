@@ -22,11 +22,11 @@ Further, by using AppHub or another service, you can hot update your app, withou
 
 ### ClojureScript and React Native
 - [ClojureScript React Native home, resources](http://cljsrn.org)
-- [Re-natal, your skeleton project for ClojureScript React Native](https://github.com/drapanjanas/re-natal)
-#### Navigation
+- [Re-natal, your skeleton project for ClojureScript React Native](https://github.com/drapanjanas/re-natal)  
+-- Navigation  
 - [How to navigate in mobile ClojureScript, re-navigate](https://github.com/vikeri/re-navigate)
 - [A more substantive example of navigation](https://github.com/weltan/navigation/blob/master/src/navigator_cljs/ios/core.cljs)
-- [Routing and Navigation in React Native](http://blog.paracode.com/2016/01/05/routing-and-navigation-in-react-native/)
-#### Other
+- [Routing and Navigation in React Native](http://blog.paracode.com/2016/01/05/routing-and-navigation-in-react-native/)  
+-- Other  
 - [Externs for React Native, nice](https://github.com/artemyarulin/react-native-externs)
 - [Someone liked this as an easy mobile database](https://github.com/realm/realm-js)
