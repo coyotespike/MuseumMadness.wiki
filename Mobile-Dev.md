@@ -15,6 +15,7 @@ Further, by using AppHub or CodePush, you can hot update your app, without waiti
 - [Swiper component home](https://github.com/leecade/react-native-swiper)
 - [NavigationExperimental's original home, with helpful links](https://github.com/ericvicenti/navigation-rfc)
 - [Redux, which is much like re-frame and is important to RN](http://redux.js.org/)
+- [react-native-web lets you use React Native components in the browser. The worm turns](https://github.com/necolas/react-native-web)
 
 ### ClojureScript and React Native
 - [ClojureScript React Native home, resources](http://cljsrn.org)
