@@ -26,3 +26,4 @@ Further, by using AppHub or CodePush, you can hot update your app, without waiti
 **-- Other**
 - [Externs for React Native, nice](https://github.com/artemyarulin/react-native-externs)
 - [Someone liked this as an easy mobile database](https://github.com/realm/realm-js)
+- [Datascript is another database solution, already in ClojureScript](https://github.com/tonsky/datascript)
