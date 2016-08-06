@@ -26,14 +26,14 @@ Then, `re-natal xcode` and let it build in Xcode.
 Still didn't work. Reset content and settings in Simulator, closed Xcode,
 simulator, Terminal.
 
-`git remote add futureapp https://github.com/rhiroy/future-app.git`
-`git fetch futureapp`
-`git diff futureapp/master`
+`git remote add futureapp https://github.com/rhiroy/future-app.git`  
+`git fetch futureapp`  
+`git diff futureapp/master`  
 
 Sadly the diff was too long to read, and unhelpful.
 
 This command is cool because you can compare two specific files.
-git diff master:./ponder/ios/core.cljs futureapp/master:./future<sub>app</sub>/ios/core.cljs
+=git diff master:./ponder/ios/core.cljs futureapp/master:./future<sub>app</sub>/ios/core.cljs=
 
 I tried running from xcode, kept getting a network error message or one that
 said Xcode couldn't connect to the pid. Restarted computer. Still no love.
