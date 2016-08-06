@@ -10,6 +10,8 @@
 
 [[MVP Specs]]
 
+[[Collaboration Steps]]
+
 [[Installing a New Component: Swiper Example]]
 
 [[How we pimped our command lines]]
