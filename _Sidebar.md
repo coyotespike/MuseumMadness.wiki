@@ -12,6 +12,10 @@
 
 [[Installing a New Component: Swiper Example]]
 
+[[How we pimped our command lines]]
+
+[[Git Notes]]
+
 [[Recording Notes]]
 
 [[Relevant Products and Companies]]
