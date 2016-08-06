@@ -48,3 +48,9 @@ This is evidence that pushing the repo and then pulling it does not lose
 software that re-natal installs. I can think of two remaining possibilities:
 some weird hardware thing, and changes you made to Xcode. Occam's Razor points
 to the latter.
+
+Later: I was able to clone my repo into your computer and run it. `lein clean`,
+then and only then `re-natal use-figwheel`, `react-native run-ios`.
+
+With the same process, I now have the familiar GET error with your repo on my computer,
+except Figwheel cannot fix it.
