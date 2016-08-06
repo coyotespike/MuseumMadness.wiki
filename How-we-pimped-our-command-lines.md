@@ -8,7 +8,7 @@ Then went into the `.zshrc` file, and changed the theme to `agnoster`.
 To make `agnoster` theme work with emacs, we downloaded melso LG font, and made it
 the default font in Terminal and in Emacs.
 
-For Emacs, we actually need to do `M-x customize-face RET default` and then save the melso font, otherwise we have to do it every time emacs starts up.
+For Emacs, we need to add to our .emacs `(add-to-list 'default-frame-alist '(font . "Meslo LG M DZ for Powerline" ))`, say right after powerline, otherwise we have to set the font every time emacs starts up.
 
 Then, we followed the directions in here
 <https://github.com/olivierverdier/zsh-git-prompt>, to clone the repo, get
