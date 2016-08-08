@@ -1,30 +1,31 @@
-<div id="table-of-contents">
-<h2>Table of Contents</h2>
-<div id="text-table-of-contents">
-<ul>
-<li><a href="#orgheadline17">1. Git</a>
-<ul>
-<li><a href="#orgheadline1">1.1. git &#x2013;help, git help &lt;command&gt; or &lt;concept&gt;</a></li>
-<li><a href="#orgheadline2">1.2. git branch</a></li>
-<li><a href="#orgheadline3">1.3. git branch -a</a></li>
-<li><a href="#orgheadline4">1.4. git checkout</a></li>
-<li><a href="#orgheadline5">1.5. git diff &lt;source-branch&gt; &lt;target-branch&gt;</a></li>
-<li><a href="#orgheadline6">1.6. git log</a></li>
-<li><a href="#orgheadline7">1.7. git fetch</a></li>
-<li><a href="#orgheadline8">1.8. git clone</a></li>
-<li><a href="#orgheadline9">1.9. git pull</a></li>
-<li><a href="#orgheadline10">1.10. git rebase</a></li>
-<li><a href="#orgheadline11">1.11. git push</a></li>
-<li><a href="#orgheadline12">1.12. git checkout</a></li>
-<li><a href="#orgheadline13">1.13. git blame &lt;path-to-file&gt;</a></li>
-<li><a href="#orgheadline14">1.14. tracking and remote tracking branches</a></li>
-<li><a href="#orgheadline15">1.15. Resources</a></li>
-<li><a href="#orgheadline16">1.16. Simple workflow</a></li>
-</ul>
-</li>
-</ul>
-</div>
-</div>
+## Git Example Worfklow
+Here is an example workflow.  
+
+I wonder whether you've pushed any changes to our repo. I run `git fetch` so
+that my `origin/master` gets updated. Then I run `git status`, which will tell
+me (a) if I have any new changes locally that haven't been committed, (b) if
+origin/master is ahead of me, (c) if everything is up-to-date.
+
+Suppose you have actually sent some changes. Then I see that my `master` is one
+or two commits behind `origin/master`. I run `git diff origin/master master` to
+compare the two. I like what I see, so I run `git merge origin/master master`,
+and now I am up to date.
+
+If I had already known that I wanted to accept whatever changes were in the
+remote repo, I could have just run `git pull` to do both `fetch` and `merge`.
+
+Now I am ready to work. I run `git checkout my-branch`, or if it's a new branch,
+`git checkout -b my-new-branch`. When I open a file from the shell with this new
+branch, I'll see the updates and can get to work.
+
+After I make my changes, I'm ready to preserve them. I run `git add .` and `git
+commit -m "my commit message here"`. Then I can push that branch, or merge into
+`master` and then push `master`.
+
+There are also ways to give you more ownership over your remote repo, so that
+you approve any changes I push before they affect the remote repo. In that case
+I would make a `pull request` but I don't know all the details.
+
 
 # Git<a id="orgheadline17"></a>
 
