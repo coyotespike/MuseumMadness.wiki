@@ -4,7 +4,7 @@ Here is an example workflow.
 I wonder whether you've pushed any changes to our repo. I run `git fetch` so
 that my `origin/master` gets updated. Then I run `git status`, which will tell
 me (a) if I have any new changes locally that haven't been committed, (b) if
-origin/master is ahead of me, (c) if everything is up-to-date.
+`origin/master` is ahead of my `master` because you've made changes, or (c) if everything is up-to-date.
 
 Suppose you have actually sent some changes. Then I see that my `master` is one
 or two commits behind `origin/master`. I run `git diff origin/master master` to
