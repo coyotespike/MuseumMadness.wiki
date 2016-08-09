@@ -21,5 +21,10 @@ A way to propose a resolution to a single actions, e.g. mail: reply, reply all, 
 Can be at the top of a list or directly in the nav bar. Depending on use case, you choose the best option.
 
 ## Keyboards
-Are standard and always have the same
+iOS keyboards are standard and always have the same ?
+
+## Active Color
+The color to be displayed when the button is actionable. 
+Default is specific electric blue, but is pink in music and yellow in notes. 
+You can change it to your brand color. 
 
