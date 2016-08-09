@@ -14,7 +14,7 @@
 2 or 3 sections, you will use it to make options available where 2 or more options can be selected together.
 Used at the top of list of notifications.
 
-## Action Sheet
+### Action Sheet
 A way to propose a resolution to a single actions, e.g. mail: reply, reply all, or forward.
 
 ## Search
