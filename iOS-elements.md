@@ -14,7 +14,7 @@
 2 or 3 sections, you will use it to make options available where 2 or more options can be selected together.
 Used at the top of list of notifications.
 
-### Action Sheet
+## Action Sheet
 A way to propose a resolution to a single actions, e.g. mail: reply, reply all, or forward.
 
 ## Search
@@ -23,7 +23,7 @@ Can be at the top of a list or directly in the nav bar. Depending on use case, y
 ## Keyboards
 iOS keyboards are standard and always have the same ?
 
-## Active Color
+### Active Color
 The color to be displayed when the button is actionable. 
 Default is specific electric blue, but is pink in music and yellow in notes. 
 You can change it to your brand color. 
