@@ -14,6 +14,8 @@
 
 [[Installing a New Component: Swiper Example]]
 
+[[Installing a New Component: react-native-sound Example]]
+
 [[How we pimped our command lines]]
 
 [[Git Notes]]
