@@ -13,7 +13,7 @@ To get it into our code, we can do something like:
 
 at the top of our file.
 
-Then, to make a new `Audio-player`, we can do something like:
+Then, to make a new `Audio-player`, we can do something like:  
 `(def audio-player (Audio-player. "absolute-path-to-your-sound-file-as-a-string"))`
 
 Because this `Audio-player` is an object constructor, we instantiate a new instance by putting `.` after its name, `Audio-player.`, and then we pass it the arguments. According to [the project repo](https://github.com/zmxv/react-native-sound), we can pass three arguments: a path to the sound file (which must be an absolute path if we don't give it the expected base path), the base path, and third an optional error function which gets called if something goes wrong.
@@ -29,4 +29,6 @@ Next, we can use our Audio-player:
     [text {:style {:color "white" :text-align "center" :font-weight "bold"}} "Shit We Don't Need"]]])
 ```
 
-Notice how we use it. The audio-player has a method, a function. In Javascript we would say `audio-player.play()` to call the `play` method. In ClojureScript we have a stylistic preference for calling the method on the object, `(.play audio-player)`. This is purely stylistic, and arguably obscures the fact that we are using an object, not a pure function, and the object contains a method `play` which we are calling here.
+Notice how we use it, in the `:on-press` prop of our button/touchable-highlight.  
+
+The audio-player has a method, a function. In Javascript we would say `audio-player.play()` to call the `play` method. In ClojureScript we have a stylistic preference for calling the method on the object, `(.play audio-player)`. This is purely stylistic, and arguably obscures the fact that we are using an object, not a pure function, and the object contains a method `play` which we are calling here.
