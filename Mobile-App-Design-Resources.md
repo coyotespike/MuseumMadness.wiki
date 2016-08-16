@@ -2,4 +2,6 @@ https://medium.com/sketch-app-sources/five-app-prototyping-tools-compared-form-f
 
 https://designcode.io/xcode
 
-Ed Tech: http://fredrikdeboer.com/2016/08/10/teachers-are-laborers-not-merchants/
+https://neonto.com
+
+Ed Tech philosophy: http://fredrikdeboer.com/2016/08/10/teachers-are-laborers-not-merchants/
