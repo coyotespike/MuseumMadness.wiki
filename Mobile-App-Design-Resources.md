@@ -10,7 +10,7 @@ http://ionic.io/products/creator
 
 Code-free hackathon http://www.protohack.org
 
-Ed Tech philosophy: http://fredrikdeboer.com/2016/08/10/teachers-are-laborers-not-merchants/
-[Export to Proto.io from Sketch](https://proto.io/en/new-features/photoshop-and-sketch-plugins/)
-[Quora: How to export from Sketch?](https://www.quora.com/UI-Designers-How-to-organize-and-export-mockups-assets-from-Sketch-App)
+Ed Tech philosophy: http://fredrikdeboer.com/2016/08/10/teachers-are-laborers-not-merchants/  
+[Export to Proto.io from Sketch](https://proto.io/en/new-features/photoshop-and-sketch-plugins/)  
+[Quora: How to export from Sketch?](https://www.quora.com/UI-Designers-How-to-organize-and-export-mockups-assets-from-Sketch-App)  
 [Quora: what prototype-to-code tools exist? A: none, really](https://www.quora.com/Which-high-professional-mobile-prototyping-tools-where-you-can-export-the-whole-prototype-and-animations-into-real-native-iOS-or-and-Android-code)
