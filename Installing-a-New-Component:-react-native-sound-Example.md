@@ -1,8 +1,9 @@
 ### Installing a new component
 A second example of installing and using a new component!
 
-Because this particular package is already part of react-native, to use it in our project we just run:  
-`react-native link react-native-sound`
+Because this particular package is already part of react-native, to use it in our project we just run:
+First we run, as before, `npm install react-native-sound --save`.     
+Then we run `react-native link react-native-sound`
 
 Then we drag the sound file into our project, like our `images/` folder if we want.  
 
