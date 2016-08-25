@@ -1,0 +1,2 @@
+To nuke everything: 
+`npm cache clean && watchman watch-del-all && rm -rf node_modules && npm install && npm start -- --reset-cache && re-natal deps && lein clean && lein cljsbuild once && re-natal use-figwheel`
