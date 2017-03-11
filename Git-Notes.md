@@ -138,12 +138,14 @@ last-known status of the remote `master`.
 [Heavy going, but explains the difference between tracking branches and remote-tracking branches](http://www.gitguys.com/topics/tracking-branches-and-remote-tracking-branches/)  
 [Never work on master, never commit to the master branch](http://www.markjberger.com/git-tips-for-beginners/)  
 [Be promiscuous: Git means never having to say "you should have"](http://2ndscale.com/rtomayko/2008/the-thing-about-git)
+
 [The git parable](http://tom.preston-werner.com/2009/05/19/the-git-parable.html)  
 
 <https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches>
 
 
 [Think like (a) Git](http://think-like-a-git.net/)
+
 [Mary Rose Cook: Git in Six Hundred Words](https://maryrosecook.com/blog/post/git-in-six-hundred-words)
 
 ## Simple workflow<a id="orgheadline16"></a>
