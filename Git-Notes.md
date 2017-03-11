@@ -24,7 +24,7 @@ commit -m "my commit message here"`. Then I can push that branch, or merge into
 
 There are also ways to give you more ownership over your remote repo, so that
 you approve any changes I push before they affect the remote repo. In that case
-I would make a `pull request` but I don't know all the details.
+I would make a `pull request`.
 
 
 # Git<a id="orgheadline17"></a>
